@@ -1324,8 +1324,8 @@
 
     function buildSummaryMessage(dateKey = state.activeDate, totals = getTodayTotals()) {
       const lines = [
-        `*THAMY SALON - DAILY SUMMARY*`,
-        `Date: ${formatDisplayDate(dateKey)} (${dateKey})`,
+        `*✂️THAMY SALON - DAILY SUMMARY✂️*`,
+        `📆Date: ${formatDisplayDate(dateKey)} (${dateKey})`,
         `--------------------------------`
       ];
 
@@ -1340,8 +1340,8 @@
       }
 
       lines.push(`--------------------------------`);
-      lines.push(`Total Jobs: ${totals.totalJobs}`);
-      lines.push(`*GRAND TOTAL: Rs. ${totals.totalRevenue.toLocaleString()}*`);
+      lines.push(`📄Total Jobs: ${totals.totalJobs}`);
+      lines.push(`*💰GRAND TOTAL: Rs. ${totals.totalRevenue.toLocaleString()}*`);
       return lines.join("\n");
     }
 
