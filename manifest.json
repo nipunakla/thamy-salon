@@ -1,0 +1,12 @@
+{
+  "background_color": "#080808",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "THAMY SALON",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "THAMY SALON",
+  "start_url": "https://nipunakla.github.io/thamy-salon/",
+  "theme_color": "#900404",
+  "lang": "si"
+}
