@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.nipunakla.twa",
+        "sha256_cert_fingerprints": ["30:7A:92:7B:6C:D3:8B:C5:38:1D:2A:E8:06:FF:A7:DB:5C:F0:00:30:48:92:D5:D6:5F:F6:72:BB:18:85:DE:81"]
+      }
+    }]
